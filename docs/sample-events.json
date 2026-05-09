@@ -1,0 +1,202 @@
+[
+  {
+    "eventId": "evt-001",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "Login",
+    "eventTimestampUtc": "2026-05-09T08:00:00.000Z",
+    "properties": { "loginMethod": "email", "platform": "web" }
+  },
+  {
+    "eventId": "evt-002",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "PageViewed",
+    "eventTimestampUtc": "2026-05-09T08:01:15.000Z",
+    "properties": { "page": "/home", "referrer": "google.com" }
+  },
+  {
+    "eventId": "evt-003",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "Search",
+    "eventTimestampUtc": "2026-05-09T08:02:30.000Z",
+    "properties": { "query": "running shoes", "resultsCount": 42 }
+  },
+  {
+    "eventId": "evt-004",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "ProductViewed",
+    "eventTimestampUtc": "2026-05-09T08:04:00.000Z",
+    "properties": { "productId": "prod-9901", "productName": "Air Runner Pro", "price": 129.99 }
+  },
+  {
+    "eventId": "evt-005",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "AddToCart",
+    "eventTimestampUtc": "2026-05-09T08:06:45.000Z",
+    "properties": { "productId": "prod-9901", "quantity": 1, "cartTotal": 129.99 }
+  },
+  {
+    "eventId": "evt-006",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "CheckoutStarted",
+    "eventTimestampUtc": "2026-05-09T08:10:00.000Z",
+    "properties": { "cartTotal": 129.99, "itemCount": 1 }
+  },
+  {
+    "eventId": "evt-007",
+    "storeId": "store-001",
+    "userId": "user-101",
+    "email": "alice@example.com",
+    "deviceId": "device-A1",
+    "eventType": "CheckoutCompleted",
+    "eventTimestampUtc": "2026-05-09T08:14:22.000Z",
+    "properties": { "orderId": "ORD-20260509-001", "total": 129.99, "paymentMethod": "credit_card" }
+  },
+  {
+    "eventId": "evt-008",
+    "storeId": "store-001",
+    "userId": "user-102",
+    "email": "bob@example.com",
+    "deviceId": "device-B2",
+    "eventType": "PageViewed",
+    "eventTimestampUtc": "2026-05-09T09:00:00.000Z",
+    "properties": { "page": "/home" }
+  },
+  {
+    "eventId": "evt-009",
+    "storeId": "store-001",
+    "userId": "user-102",
+    "email": "bob@example.com",
+    "deviceId": "device-B2",
+    "eventType": "ProductViewed",
+    "eventTimestampUtc": "2026-05-09T09:03:10.000Z",
+    "properties": { "productId": "prod-5502", "productName": "Trail Blazer Boots", "price": 189.00 }
+  },
+  {
+    "eventId": "evt-010",
+    "storeId": "store-001",
+    "userId": "user-102",
+    "email": "bob@example.com",
+    "deviceId": "device-B2",
+    "eventType": "AddToCart",
+    "eventTimestampUtc": "2026-05-09T09:08:00.000Z",
+    "properties": { "productId": "prod-5502", "quantity": 1, "cartTotal": 189.00 }
+  },
+  {
+    "eventId": "evt-011",
+    "storeId": "store-001",
+    "userId": "user-102",
+    "email": "bob@example.com",
+    "deviceId": "device-B2",
+    "eventType": "CheckoutStarted",
+    "eventTimestampUtc": "2026-05-09T09:12:00.000Z",
+    "properties": { "cartTotal": 189.00 }
+  },
+  {
+    "eventId": "evt-012",
+    "storeId": "store-001",
+    "userId": "user-102",
+    "email": "bob@example.com",
+    "deviceId": "device-B2",
+    "eventType": "PaymentError",
+    "eventTimestampUtc": "2026-05-09T09:14:05.000Z",
+    "properties": { "errorMessage": "Card declined: insufficient funds", "errorCode": "DECLINED_001" }
+  },
+  {
+    "eventId": "evt-013",
+    "storeId": "store-001",
+    "userId": "user-103",
+    "email": null,
+    "deviceId": "device-C3",
+    "eventType": "PageViewed",
+    "eventTimestampUtc": "2026-05-09T10:00:00.000Z",
+    "properties": { "page": "/sale" }
+  },
+  {
+    "eventId": "evt-014",
+    "storeId": "store-001",
+    "userId": "user-103",
+    "email": "carol@example.com",
+    "deviceId": "device-C3",
+    "eventType": "Search",
+    "eventTimestampUtc": "2026-05-09T10:05:00.000Z",
+    "properties": { "query": "winter jacket", "resultsCount": 18 }
+  },
+  {
+    "eventId": "evt-015",
+    "storeId": "store-001",
+    "userId": "user-103",
+    "email": "carol@example.com",
+    "deviceId": "device-C3",
+    "eventType": "ApplicationError",
+    "eventTimestampUtc": "2026-05-09T10:07:30.000Z",
+    "properties": { "errorMessage": "Failed to load product images", "errorCode": "IMG_LOAD_500" }
+  },
+  {
+    "eventId": "evt-016",
+    "storeId": "store-002",
+    "userId": "user-104",
+    "email": "dan@example.com",
+    "deviceId": "device-D4",
+    "eventType": "Login",
+    "eventTimestampUtc": "2026-05-09T11:00:00.000Z",
+    "properties": { "loginMethod": "google_oauth", "platform": "mobile" }
+  },
+  {
+    "eventId": "evt-017",
+    "storeId": "store-002",
+    "userId": "user-104",
+    "email": "dan@example.com",
+    "deviceId": "device-D4",
+    "eventType": "ProductViewed",
+    "eventTimestampUtc": "2026-05-09T11:02:00.000Z",
+    "properties": { "productId": "prod-7703", "productName": "Yoga Mat Pro", "price": 59.99 }
+  },
+  {
+    "eventId": "evt-018",
+    "storeId": "store-002",
+    "userId": "user-104",
+    "email": "dan@example.com",
+    "deviceId": "device-D4",
+    "eventType": "AddToCart",
+    "eventTimestampUtc": "2026-05-09T11:04:00.000Z",
+    "properties": { "productId": "prod-7703", "quantity": 2, "cartTotal": 119.98 }
+  },
+  {
+    "eventId": "evt-019",
+    "storeId": "store-002",
+    "userId": "user-105",
+    "email": "eve@example.com",
+    "deviceId": "device-E5",
+    "eventType": "PageViewed",
+    "eventTimestampUtc": "2026-05-09T14:00:00.000Z",
+    "properties": { "page": "/new-arrivals" }
+  },
+  {
+    "eventId": "evt-020",
+    "storeId": "store-002",
+    "userId": "user-105",
+    "email": "eve@example.com",
+    "deviceId": "device-E5",
+    "eventType": "NetworkError",
+    "eventTimestampUtc": "2026-05-09T14:02:30.000Z",
+    "properties": { "errorMessage": "Connection timeout after 30s", "endpoint": "/api/products" }
+  }
+]
